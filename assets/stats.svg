@@ -67,13 +67,13 @@
   <text x="470" y="30" class="title">GitHub Stats</text>
 
   <text x="470" y="70" class="stat-label">Total Contributions</text>
-  <text x="470" y="95" class="stat-value">343</text>
+  <text x="470" y="95" class="stat-value">351</text>
 
   <text x="470" y="130" class="stat-label">Current Streak</text>
-  <text x="470" y="155" class="stat-value">2 days</text>
+  <text x="470" y="155" class="stat-value">4 days</text>
 
   <text x="700" y="70" class="stat-label">Public Repos</text>
-  <text x="700" y="95" class="stat-value">15</text>
+  <text x="700" y="95" class="stat-value">16</text>
 
   <text x="700" y="130" class="stat-label">Total Stars</text>
   <text x="700" y="155" class="stat-value">2</text>
