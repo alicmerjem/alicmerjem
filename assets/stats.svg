@@ -17,48 +17,48 @@
         <text x="0" y="54" class="lang-name">JavaScript</text>
         <text x="300" y="54" text-anchor="end" class="lang-pct">54.0%</text>
         <rect x="0" y="60" width="300" height="10" rx="5" fill="#2a2a45"/>
-        <rect x="0" y="60" width="162.08997150113098" height="10" rx="5" fill="#f1e05a">
-          <animate attributeName="width" from="0" to="162.08997150113098" dur="1s" fill="freeze"/>
+        <rect x="0" y="60" width="161.94397714311822" height="10" rx="5" fill="#f1e05a">
+          <animate attributeName="width" from="0" to="161.94397714311822" dur="1s" fill="freeze"/>
         </rect>
       
 
         <text x="0" y="84" class="lang-name">Makefile</text>
         <text x="300" y="84" text-anchor="end" class="lang-pct">12.1%</text>
         <rect x="0" y="90" width="300" height="10" rx="5" fill="#2a2a45"/>
-        <rect x="0" y="90" width="36.36700663884828" height="10" rx="5" fill="#8fa3ff">
-          <animate attributeName="width" from="0" to="36.36700663884828" dur="1s" fill="freeze"/>
+        <rect x="0" y="90" width="36.334250893764775" height="10" rx="5" fill="#8fa3ff">
+          <animate attributeName="width" from="0" to="36.334250893764775" dur="1s" fill="freeze"/>
         </rect>
       
 
         <text x="0" y="114" class="lang-name">Kotlin</text>
         <text x="300" y="114" text-anchor="end" class="lang-pct">8.9%</text>
         <rect x="0" y="120" width="300" height="10" rx="5" fill="#2a2a45"/>
-        <rect x="0" y="120" width="26.6181069891639" height="10" rx="5" fill="#A97BFF">
-          <animate attributeName="width" from="0" to="26.6181069891639" dur="1s" fill="freeze"/>
+        <rect x="0" y="120" width="26.594132073224262" height="10" rx="5" fill="#A97BFF">
+          <animate attributeName="width" from="0" to="26.594132073224262" dur="1s" fill="freeze"/>
         </rect>
       
 
         <text x="0" y="144" class="lang-name">PHP</text>
         <text x="300" y="144" text-anchor="end" class="lang-pct">8.3%</text>
         <rect x="0" y="150" width="300" height="10" rx="5" fill="#2a2a45"/>
-        <rect x="0" y="150" width="25.019720564097955" height="10" rx="5" fill="#4F5D95">
-          <animate attributeName="width" from="0" to="25.019720564097955" dur="1s" fill="freeze"/>
+        <rect x="0" y="150" width="24.99718531402921" height="10" rx="5" fill="#4F5D95">
+          <animate attributeName="width" from="0" to="24.99718531402921" dur="1s" fill="freeze"/>
         </rect>
       
 
         <text x="0" y="174" class="lang-name">Java</text>
         <text x="300" y="174" text-anchor="end" class="lang-pct">6.4%</text>
         <rect x="0" y="180" width="300" height="10" rx="5" fill="#2a2a45"/>
-        <rect x="0" y="180" width="19.305084884167204" height="10" rx="5" fill="#b07219">
-          <animate attributeName="width" from="0" to="19.305084884167204" dur="1s" fill="freeze"/>
+        <rect x="0" y="180" width="19.28769680365893" height="10" rx="5" fill="#b07219">
+          <animate attributeName="width" from="0" to="19.28769680365893" dur="1s" fill="freeze"/>
         </rect>
       
 
         <text x="0" y="204" class="lang-name">C++</text>
         <text x="300" y="204" text-anchor="end" class="lang-pct">4.3%</text>
         <rect x="0" y="210" width="300" height="10" rx="5" fill="#2a2a45"/>
-        <rect x="0" y="210" width="12.808485966960907" height="10" rx="5" fill="#f34b7d">
-          <animate attributeName="width" from="0" to="12.808485966960907" dur="1s" fill="freeze"/>
+        <rect x="0" y="210" width="12.796949369918268" height="10" rx="5" fill="#f34b7d">
+          <animate attributeName="width" from="0" to="12.796949369918268" dur="1s" fill="freeze"/>
         </rect>
       
   </g>
@@ -67,13 +67,13 @@
   <text x="470" y="30" class="title">GitHub Stats</text>
 
   <text x="470" y="70" class="stat-label">Total Contributions</text>
-  <text x="470" y="95" class="stat-value">366</text>
+  <text x="470" y="95" class="stat-value">371</text>
 
   <text x="470" y="130" class="stat-label">Current Streak</text>
-  <text x="470" y="155" class="stat-value">2 days</text>
+  <text x="470" y="155" class="stat-value">3 days</text>
 
   <text x="700" y="70" class="stat-label">Public Repos</text>
-  <text x="700" y="95" class="stat-value">16</text>
+  <text x="700" y="95" class="stat-value">17</text>
 
   <text x="700" y="130" class="stat-label">Total Stars</text>
   <text x="700" y="155" class="stat-value">2</text>
